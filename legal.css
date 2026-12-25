@@ -20,4 +20,5 @@ li { margin: 6px 0; }
 a { color: var(--accent-hi); }
 mark { background: #3a2f10; color: #fbbf24; padding: 1px 6px; border-radius: 4px; }
 footer { border-top: 1px solid #1b1b22; padding: 30px 0 44px; color: var(--dim); font-size: 14.5px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 0; }
 footer a { color: var(--mute); text-decoration: none; margin-right: 22px; }
