@@ -74,6 +74,13 @@
 
   .join { text-align: center; }
   .join .note { color: var(--dim); font-size: 14.5px; margin-top: 16px; min-height: 1.6em; }
+  .price { max-width: 520px; margin: 44px auto 0; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 34px 36px 30px; text-align: left; }
+  .price .tag { font-size: 13px; font-weight: 700; letter-spacing: .14em; color: var(--dim); margin: 0 0 10px; }
+  .price .amount { font-family: "Segoe UI Variable Display", "Segoe UI", -apple-system, system-ui, sans-serif; font-size: 62px; font-weight: 800; letter-spacing: -.03em; line-height: 1; color: var(--accent-hi); }
+  .price .amount span { font-size: 17px; font-weight: 500; letter-spacing: 0; color: var(--mute); margin-left: 10px; }
+  .price ul { list-style: none; padding: 0; margin: 24px 0 0; }
+  .price li { color: #c4c4c8; padding: 9px 0 9px 26px; border-top: 1px solid #22222a; position: relative; }
+  .price li::before { content: ""; position: absolute; left: 2px; top: 19px; width: 10px; height: 2px; background: var(--accent); }
 
   footer { border-top: 1px solid #1b1b22; padding: 34px 0 44px; color: var(--dim); font-size: 14.5px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
@@ -210,8 +217,18 @@
     <div class="wrap">
       <h2>This is the founding beta</h2>
       <p class="sub" style="margin:0 auto">Use it, push it, shape it with us. Write to us, tell us in a line what you shoot, and we will reply when your seat is ready.</p>
+      <div class="price" id="price">
+        <p class="tag">FOUNDING PRICE</p>
+        <div class="amount">$19<span>one payment, no subscription</span></div>
+        <ul>
+          <li>Navio for Windows and Mac, on two of your computers</li>
+          <li>Every update we release during the beta</li>
+          <li>Version 1 included when it ships, at no extra cost</li>
+          <li>30 days to change your mind: a full refund, no questions</li>
+        </ul>
+      </div>
       <p style="margin:36px 0 0"><a class="btn" href="mailto:support@naviomedia.com?subject=Founding%20beta&amp;body=I%20would%20like%20to%20join%20the%20Navio%20founding%20beta.%0A%0AWhat%20I%20shoot%3A%20">Join the founding beta</a></p>
-      <p class="note">Opens an email to support@naviomedia.com. For Windows and Mac.</p>
+      <p class="note">Opens an email to support@naviomedia.com. You pay only when your seat is ready.</p>
     </div>
   </section>
 
@@ -220,7 +237,7 @@
 <footer>
   <div class="wrap">
     <div>© 2026 Navio</div>
-    <div><a href="privacy.html">Privacy</a><a href="terms.html">Beta terms</a><a href="mailto:support@naviomedia.com">support@naviomedia.com</a></div>
+    <div><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="privacy.html">Privacy</a><a href="mailto:support@naviomedia.com">support@naviomedia.com</a></div>
   </div>
 </footer>
 
